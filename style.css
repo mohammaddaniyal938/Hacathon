@@ -25,7 +25,7 @@
 .Hero{
     margin-top: 10px;
     width: 750px;
-    height:400px;
+    height:350px;
     /* border: 1px solid red; */
     margin: auto;
     border-radius: 40px;
@@ -38,7 +38,7 @@
     /* margin-bottom:100rem; */
     border-radius: 30px;
     position: relative;
-    top: -90px;
+    top: -74px;
 }
 .img-2{
     margin-left:145px;
@@ -47,7 +47,7 @@
     overflow: hidden;
     /* border-radius: 0px 0px 50px 0px; */
     position: relative;
-    top: -185px;
+    top: -95px;
     right: 1px;
 }
 .Hero h1{
